@@ -1,0 +1,8 @@
+EXTERNAL source export readonly alias function
+TYPES int string array
+KEYWORDS if elif else then fi for while until do done in case esac break continue return exit function select time local
+STDFUNCS echo read printf test expr let grep awk sed cut find xargs basename dirname pwd cd ls mv cp rm mkdir touch sleep kill wait trap cat
+MATHSYM +-*/<>=!&|%
+OTHERSYM ()[]{}.;,`$\
+STRINGDELIMITERS '"
+SLCOMMENT #

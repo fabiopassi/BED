@@ -1,0 +1,9 @@
+EXTERNAL const var usingnamespace comptime export pub extern inline noinline
+TYPES i8 i16 i32 i64 i128 u8 u16 u32 u64 u128 isize usize f16 f32 f64 bool void anyerror noreturn type error enum union struct opaque fn comptime_int comptime_float
+KEYWORDS if else switch while for break continue return try catch defer errdefer unreachable asm suspend resume await nosuspend yield ororelse andelse
+STDFUNCS @import @sizeOf @typeOf @alignOf @intCast @floatCast @as @ptrCast @intToEnum @panic @compileError @compileLog @memcpy @memset @bitCast @typeInfo
+MATHSYM %+-*/<>=!&|^~
+OTHERSYM ()[]{}.;,:@?\
+STRINGDELIMITERS '"
+SLCOMMENT //
+MLCOMMENT /*

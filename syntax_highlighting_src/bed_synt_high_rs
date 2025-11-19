@@ -1,0 +1,9 @@
+EXTERNAL use mod pub crate extern super self Self
+TYPES i8 i16 i32 i64 i128 u8 u16 u32 u64 u128 isize usize f32 f64 bool char str String Result Option Box Vec slice tuple
+KEYWORDS fn let mut const static struct enum trait impl for while loop if else match break continue return move ref in where as dyn type async await unsafe yield crate super self Self
+STDFUNCS println! print! format! panic! Some None Ok Err drop clone dbg vec! todo! unreachable! assert! assert_eq! matches!
+MATHSYM %+-*/<>=!&|^~
+OTHERSYM ()[]{}.;,:@?\`$
+STRINGDELIMITERS '"
+SLCOMMENT //
+MLCOMMENT /*

@@ -1,0 +1,8 @@
+EXTERNAL import from as global nonlocal
+TYPES int float bool str list tuple dict set bytes object range complex type
+KEYWORDS if elif else for while break continue pass return def class lambda try except finally raise with assert yield del async await in is not and or
+STDFUNCS print input len range open sorted map filter zip enumerate isinstance hasattr getattr setattr abs sum min max any all dir vars repr id type isinstance
+MATHSYM %+-*/<>=!@
+OTHERSYM ()[]{}.:,\;
+STRINGDELIMITERS '"
+SLCOMMENT #

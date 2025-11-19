@@ -1,0 +1,9 @@
+EXTERNAL #include #define #ifdef #endif
+TYPES char int float double void struct enum bool FILE
+KEYWORDS if for while do continue break goto static inline return switch default typedef
+STDFUNCS malloc calloc realloc memset memcmp free printf fprintf putc write getc fgetc fscanf read fread fwrite fopen fclose
+MATHSYM %+-*/<>&|=!?
+OTHERSYM ()[]{}.;\,
+STRINGDELIMITERS '"
+SLCOMMENT //
+MLCOMMENT /*

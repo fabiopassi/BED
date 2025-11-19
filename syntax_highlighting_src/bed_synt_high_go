@@ -1,0 +1,9 @@
+EXTERNAL import package const var type
+TYPES int int8 int16 int32 int64 uint uint8 uint16 uint32 uint64 float32 float64 complex64 complex128 bool byte rune string error
+KEYWORDS if else switch case default for range break continue return defer go func struct interface select chan map make new fallthrough goto type
+STDFUNCS append cap close complex copy delete imag len make new panic print println real recover
+MATHSYM %+-*/<>=!&|^
+OTHERSYM ()[]{}.;,:\
+STRINGDELIMITERS '"
+SLCOMMENT //
+MLCOMMENT /*

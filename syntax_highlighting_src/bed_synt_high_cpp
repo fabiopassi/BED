@@ -1,0 +1,9 @@
+EXTERNAL #include #define #ifdef #endif using namespace template typename extern
+TYPES int float double char bool void short long signed unsigned auto size_t std::string std::vector std::map std::unordered_map std::set std::array
+KEYWORDS if else switch case default for while do break continue return goto try catch throw new delete this class struct union enum public private protected virtual override const constexpr static mutable inline friend operator typedef typename namespace using explicit noexcept
+STDFUNCS printf scanf cin cout cerr endl std::move std::swap std::sort std::min std::max std::begin std::end std::find std::getline std::to_string stoi stod
+MATHSYM %+-*/<>&|=!?^~<>
+OTHERSYM ()[]{}.;,:\
+STRINGDELIMITERS '"
+SLCOMMENT //
+MLCOMMENT /*
